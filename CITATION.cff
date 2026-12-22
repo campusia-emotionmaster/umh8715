@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8715: interactive labs for business plan and entrepreneurship (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25540682"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25540682"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25540683"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8715/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8715"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Ferrer-Montiel"
+    given-names: "Antonio"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-2973-6607"
+  - family-names: "Fernández-Carvajal"
+    given-names: "Asia"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0003-2741-1427"
+  - family-names: "Barrajón-Catalán"
+    given-names: "Enrique"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-8113-0795"
+keywords:
+  - business plan
+  - entrepreneurship
+  - market size
+  - SWOT
+  - cash flow
+  - pitch
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
